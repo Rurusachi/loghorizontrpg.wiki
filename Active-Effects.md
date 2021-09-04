@@ -144,11 +144,11 @@ Do not change ".value" through active effects.
 * data.fate.max
 
 ### Inventory slots
-* data.inventory.value
+* data.inventory.value (Do not change)
 * data.inventory.max
 
 ### Skill rank
-* data.item.sr.value (Only if the effect is attached to a skill or an item)
+* data.item.sr.value (Do not change. Only available if the effect is attached to a skill or an item)
 
 ### Character rank
 * data.cr (Do not change)
