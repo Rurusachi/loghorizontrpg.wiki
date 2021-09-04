@@ -151,4 +151,4 @@ Do not change ".value" through active effects.
 * data.item.sr.value (Only if the effect is attached to a skill or an item)
 
 ### Character rank
-* data.cr
+* data.cr (Do not change)
